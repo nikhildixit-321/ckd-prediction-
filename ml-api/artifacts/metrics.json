@@ -1,0 +1,31 @@
+{
+  "best_model": "svm",
+  "best_f1_score": 1.0,
+  "models": {
+    "rf": {
+      "accuracy": 0.975,
+      "f1_score": 0.9804,
+      "roc_auc": 0.9993
+    },
+    "xgb": {
+      "accuracy": 0.975,
+      "f1_score": 0.9804,
+      "roc_auc": 0.9993
+    },
+    "lr": {
+      "accuracy": 0.9875,
+      "f1_score": 0.9901,
+      "roc_auc": 1.0
+    },
+    "svm": {
+      "accuracy": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0
+    },
+    "dt": {
+      "accuracy": 0.975,
+      "f1_score": 0.9804,
+      "roc_auc": 0.9667
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "is_valid": true,
+  "train_rows": 320,
+  "test_rows": 80,
+  "missing_train_columns": [],
+  "missing_test_columns": [],
+  "unexpected_targets": [],
+  "missing_values_in_train": {
+    "age": 5,
+    "bp": 10,
+    "sg": 33,
+    "al": 34,
+    "su": 36,
+    "rbc": 127,
+    "pc": 49,
+    "pcc": 4,
+    "ba": 4,
+    "bgr": 38,
+    "bu": 17,
+    "sc": 17,
+    "sod": 72,
+    "pot": 72,
+    "hemo": 44,
+    "pcv": 61,
+    "wc": 89,
+    "rc": 108,
+    "classification": 0
+  }
+}
